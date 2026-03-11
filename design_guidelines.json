@@ -1,0 +1,133 @@
+{
+  "project_name": "Jarvis AI Employee Dashboard",
+  "design_philosophy": {
+    "theme": "Dark Mode Only",
+    "archetype": "Electric & Neon (The Cyberpunk Command Center)",
+    "core_principles": [
+      "Data Density over White Space",
+      "High Contrast Terminals",
+      "Holographic Interactivity",
+      "Functionality is Beauty"
+    ]
+  },
+  "typography": {
+    "font_family": {
+      "headings": "Space Grotesk, sans-serif",
+      "body": "Inter, sans-serif",
+      "mono": "JetBrains Mono, monospace"
+    },
+    "import_url": "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap",
+    "rules": [
+      "Use 'Space Grotesk' for all Section Headers and KPI numbers.",
+      "Use 'JetBrains Mono' for all data logs, IDs, timestamps, and code blocks.",
+      "Use 'Inter' for UI labels and long-form text.",
+      "Headings must have 'tracking-tight'.",
+      "Overlines/Labels must be UPPERCASE with 'tracking-[0.2em]'."
+    ]
+  },
+  "colors": {
+    "palette": {
+      "background": "0 0% 3%",
+      "foreground": "0 0% 98%",
+      "card": "0 0% 5%",
+      "card_foreground": "0 0% 98%",
+      "popover": "0 0% 5%",
+      "popover_foreground": "0 0% 98%",
+      "primary": "180 100% 50%",
+      "primary_foreground": "0 0% 0%",
+      "secondary": "270 100% 60%",
+      "secondary_foreground": "0 0% 98%",
+      "muted": "0 0% 12%",
+      "muted_foreground": "0 0% 60%",
+      "accent": "180 100% 50%",
+      "accent_foreground": "0 0% 0%",
+      "destructive": "0 100% 50%",
+      "destructive_foreground": "0 0% 98%",
+      "border": "0 0% 15%",
+      "input": "0 0% 15%",
+      "ring": "180 100% 50%"
+    },
+    "semantic": {
+      "jarvis_blue": "#00F0FF",
+      "neon_purple": "#8B5CF6",
+      "matrix_green": "#22C55E",
+      "alert_red": "#EF4444",
+      "void_black": "#050505"
+    }
+  },
+  "visual_enhancers": {
+    "glassmorphism": {
+      "technique": "Backdrop Blur + Saturation",
+      "classes": "bg-black/40 backdrop-blur-md backdrop-saturate-150 border border-white/10"
+    },
+    "holographic_glow": {
+      "technique": "Box Shadow",
+      "classes": "shadow-[0_0_20px_rgba(0,240,255,0.15)]"
+    },
+    "grid_background": {
+      "css": "background-image: linear-gradient(to right, #1f1f1f 1px, transparent 1px), linear-gradient(to bottom, #1f1f1f 1px, transparent 1px); background-size: 40px 40px;"
+    },
+    "scanlines": {
+      "css": "background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06)); background-size: 100% 2px, 3px 100%;"
+    }
+  },
+  "layout_strategies": {
+    "dashboard_grid": "Bento Grid (Grid-cols-1 md:grid-cols-4 gap-4)",
+    "container_padding": "p-6 md:p-8",
+    "sidebar": "Fixed left, w-64, glassmorphism border-r border-white/10",
+    "card_style": "Flat background (bg-card), 1px border (border-border), rounded-none or rounded-sm for technical feel."
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-primary text-primary-foreground hover:bg-primary/90 font-mono text-sm uppercase tracking-wider rounded-sm shadow-[0_0_10px_rgba(0,240,255,0.3)]",
+      "ghost": "hover:bg-primary/10 hover:text-primary text-muted-foreground font-mono uppercase text-xs"
+    },
+    "inputs": {
+      "default": "bg-black/50 border-border focus:border-primary focus:ring-1 focus:ring-primary/50 rounded-sm font-mono text-sm"
+    },
+    "cards": {
+      "default": "bg-card border border-white/5 shadow-none rounded-sm relative overflow-hidden"
+    },
+    "charts": {
+      "library": "recharts (via Shadcn Charts)",
+      "style": "Minimalist, thin lines, gradient fills (opacity 0.2 -> 0). Tooltips must be dark glass."
+    }
+  },
+  "motion": {
+    "types": [
+      "Micro-interactions: Hover states on buttons/cards (border color change)",
+      "Page Transitions: Fade + Slide Up (0.3s)",
+      "Data Updates: Number tickers for KPI changes"
+    ],
+    "library": "framer-motion"
+  },
+  "icons": {
+    "primary_library": "lucide-react",
+    "style": "Stroke width 1.5px (Thin/Tech feel)",
+    "instructions": "Use standard Lucide icons but color them with 'text-primary' or 'text-muted-foreground'. Do not use multi-color icons."
+  },
+  "images": {
+    "usage": "Minimal. Use code-generated patterns (grids, waves) instead of photos.",
+    "assets": []
+  },
+  "universal_guidelines": [
+    "NEVER use gradients for text.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Avoid generic centered layouts. Use asymmetrical grids.",
+    "Create depth through layered design elements (z-index).",
+    "Use glass-morphism effects with backdrop filters (12-24px blur).",
+    "Do NOT apply 'transition: all'. Animate specific properties.",
+    "Do NOT center align the App container.",
+    "Every interaction needs micro-animations.",
+    "Use 2-3x more spacing than feels comfortable.",
+    "All interactive elements MUST include 'data-testid'."
+  ],
+  "implementation_steps": [
+    "1. Update 'index.css' with the provided HSL color variables for the Cyberpunk theme.",
+    "2. Install and configure 'framer-motion' and 'lucide-react'.",
+    "3. Create a 'Layout' component with the Sidebar and Topbar structure.",
+    "4. Customize Shadcn UI components (Card, Button, Input) to match the 'rounded-sm' and 'border-primary' aesthetic.",
+    "5. Build the Dashboard Home with a Bento Grid layout.",
+    "6. Implement the 'Scanline' or 'Grid' background pattern in the main container."
+  ]
+}
